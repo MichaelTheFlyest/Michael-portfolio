@@ -1,0 +1,113 @@
+<!-- ...existing code... -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#071428">
+  <title>Michael Yousi — Portfolio</title>
+  <link rel="stylesheet" href="./style.css">
+  <meta name="description" content="Michael Yousi — Fullstack, MAD, UI/UX Designer">
+</head>
+<body>
+  <a class="skip-link" href="#main" style="position:absolute;left:-999px;top:auto;opacity:0">Skip to content</a>
+
+  <!-- NAVBAR -->
+  <header class="nav-wrap" role="banner">
+    <div class="container nav">
+      <a class="brand" href="index.html">Michael Yousi</a>
+
+      <nav class="nav-links" id="navLinks" role="navigation" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn" href="projects.html">See Work</a>
+      </nav>
+
+      <button id="navToggle" class="nav-toggle" aria-controls="navLinks" aria-expanded="false" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 id="hero-heading">Hi, I'm Michael Yousi</h1>
+          <p class="lead">A passionate Fullstack developer, MAD (mobile app developer), and UI/UX designer building engaging, accessible digital experiences.</p>
+          <div class="skills" aria-hidden="false">
+            <span>Fullstack</span>
+            <span>MAD</span>
+            <span>UI / UX</span>
+          </div>
+          <div class="cta">
+            <a class="btn" href="projects.html">View Projects</a>
+            <a class="btn ghost" href="contact.html">Get in touch</a>
+          </div>
+          <div class="social" aria-label="social links">
+            <a href="#" aria-label="Twitter" title="Twitter" rel="noopener">Twitter</a>
+            <a href="#" aria-label="LinkedIn" title="LinkedIn" rel="noopener">LinkedIn</a>
+            <a href="#" aria-label="GitHub" title="GitHub" rel="noopener">GitHub</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-hidden="false">
+          <div class="profile-card">
+            <div class="profile-pic" aria-hidden="true">MY</div>
+            <h3>Michael Yousi</h3>
+            <p>Fullstack • MAD • UI/UX</p>
+            <div class="card-stats" role="list">
+              <div role="listitem"><strong>5+</strong><span>projects</span></div>
+              <div role="listitem"><strong>3</strong><span>years</span></div>
+              <div role="listitem"><strong>100%</strong><span>UX focus</span></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT PREVIEW -->
+    <section class="about-preview" aria-labelledby="about-preview">
+      <div class="container">
+        <h2 id="about-preview">About Me</h2>
+        <p>I design and build full product experiences — from pixel-perfect interfaces to scalable backend systems. My workflow blends user research, prototyping, and production-ready code.</p>
+        <a class="btn ghost" href="about.html">Read more</a>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section class="featured" aria-labelledby="featured-projects">
+      <div class="container">
+        <h2 id="featured-projects">Featured Projects</h2>
+        <div id="projectsGrid" class="projects-grid" aria-live="polite">
+          <!-- projects are inserted by JS -->
+        </div>
+        <a class="btn" href="projects.html">All Projects</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div>
+        <h4>Contact</h4>
+        <p>Email: <a href="mailto:michael@example.com">michael@example.com</a></p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="about.html">About</a> · <a href="projects.html">Projects</a> · <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>© 2025 Michael Yousi</h4>
+        <p>Designed & developed by Michael — accessible, responsive, and fast.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
