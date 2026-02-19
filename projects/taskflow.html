@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>TaskFlow — Michael Yousi</title>
+    <meta name="description" content="TaskFlow — AI-powered task management app built by Michael Yousi." />
+    <link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+    <a class="sr-only" href="#main">Skip to content</a>
+    <header class="nav-wrap" role="banner">
+        <div class="container nav">
+            <a class="brand" href="../index.html">Michael Yousi</a>
+            <nav class="nav-links" id="navLinks" role="navigation" aria-label="Primary navigation">
+                <a href="../index.html">Home</a>
+                <a href="../about.html">About</a>
+                <a href="../projects.html" class="active">Projects</a>
+                <a href="../contact.html">Contact</a>
+                <a class="btn" href="../contact.html">Hire Me</a>
+            </nav>
+            <button id="navToggle" class="nav-toggle" aria-controls="navLinks" aria-expanded="false"
+                aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="project-detail-hero">
+            <div class="container">
+                <a class="project-back" href="../projects.html">← Back to Projects</a>
+                <div class="project-hero-grid">
+                    <div>
+                        <p class="section-label">Mobile App · 2024</p>
+                        <h1>TaskFlow</h1>
+                        <p class="lead">A smart task management app with AI-powered prioritization, real-time
+                            collaboration, and cross-device sync — built for modern teams and solo achievers alike.</p>
+                        <div class="project-meta">
+                            <div class="meta-item"><span class="meta-label">Role</span><span class="meta-val">Fullstack
+                                    Developer</span></div>
+                            <div class="meta-item"><span class="meta-label">Platform</span><span class="meta-val">iOS
+                                    &amp; Android</span></div>
+                            <div class="meta-item"><span class="meta-label">Duration</span><span class="meta-val">3
+                                    months</span></div>
+                            <div class="meta-item"><span class="meta-label">Status</span><span class="meta-val"
+                                    style="color:var(--green)">✅ Shipped</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="project-showcase reveal" style="background:linear-gradient(135deg,#7c5cff22,#5a3fcf22)">
+                <span
+                    style="font-size:4rem;font-weight:900;color:#a78bff;letter-spacing:-3px;font-family:inherit">TF</span>
+            </div>
+        </div>
+
+        <div class="project-content-grid">
+            <div>
+                <div class="project-section reveal">
+                    <h2>Overview</h2>
+                    <p>TaskFlow was born from frustration with bloated productivity apps. I wanted something that
+                        felt smart, fast, and personal. The app uses an AI engine to automatically prioritize your
+                        tasks based on deadlines, importance, and your work patterns — so you always know what to
+                        focus on next.</p>
+                    <p>It supports shared workspaces for teams, with real-time updates powered by WebSockets, and
+                        seamless sync across all your devices through a custom Node.js backend.</p>
+                </div>
+
+                <div class="project-section reveal">
+                    <h2>Key Features</h2>
+                    <ul>
+                        <li>AI-powered task prioritization that learns from your habits</li>
+                        <li>Real-time team collaboration with presence indicators</li>
+                        <li>Cross-device sync with conflict resolution</li>
+                        <li>Recurring tasks, subtasks, and dependency tracking</li>
+                        <li>Calendar view with drag-and-drop scheduling</li>
+                        <li>Dark mode, custom themes, and widget support</li>
+                        <li>Offline mode with background sync</li>
+                    </ul>
+                </div>
+
+                <div class="project-section reveal">
+                    <h2>Challenges &amp; Solutions</h2>
+                    <p>The biggest challenge was building a reliable offline-first sync system. I solved this by
+                        implementing an event-sourcing model where every action is logged as an immutable event,
+                        making conflict resolution deterministic and predictable.</p>
+                    <p>The AI prioritization model was built using a custom scoring algorithm that weighs urgency,
+                        importance, and historical completion patterns — no external ML APIs needed.</p>
+                </div>
+
+                <div class="project-section reveal">
+                    <h2>Tech Stack</h2>
+                    <div class="tech-stack-grid">
+                        <span class="tech-pill">React Native</span>
+                        <span class="tech-pill">Node.js</span>
+                        <span class="tech-pill">Express</span>
+                        <span class="tech-pill">MongoDB</span>
+                        <span class="tech-pill">WebSockets</span>
+                        <span class="tech-pill">Redis</span>
+                        <span class="tech-pill">JWT Auth</span>
+                        <span class="tech-pill">Expo</span>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <div class="project-links-card reveal">
+                    <h4>Project Links</h4>
+                    <a class="btn" href="#" target="_blank" rel="noopener">Live Demo</a>
+                    <a class="btn ghost" href="https://github.com" target="_blank" rel="noopener">View on GitHub</a>
+                    <a class="btn ghost" href="../contact.html">Discuss this project</a>
+                </div>
+            </div>
+        </div>
+        </div>
+
+        <section style="padding:4rem 0;border-top:1px solid var(--border);margin-top:3rem">
+            <div class="container"
+                style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem">
+                <div>
+                    <p class="muted" style="font-size:0.85rem">Next Project</p>
+                    <h3 style="margin:0">ShopWave →</h3>
+                </div>
+                <a class="btn ghost" href="shopwave.html">View ShopWave</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><a class="brand" href="../index.html">Michael Yousi</a>
+                    <p>Building digital products that make a difference.</p>
+                </div>
+                <div class="footer-col">
+                    <h5>Navigation</h5><a href="../index.html">Home</a><a href="../about.html">About</a><a
+                        href="../projects.html">Projects</a><a href="../contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h5>Contact</h5><a href="mailto:michaelyousi5@gmail.com">michaelyousi5@gmail.com</a><a
+                        href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© 2025 Michael Yousi</span><span>Designed &amp; developed with ❤️</span>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/main.js" defer></script>
+</body>
+
+</html>

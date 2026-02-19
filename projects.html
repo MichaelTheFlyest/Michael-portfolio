@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Projects — Michael Yousi</title>
+    <meta name="description" content="Explore the projects built by Michael Yousi — web, mobile, and design work." />
+    <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+    <a class="sr-only" href="#main">Skip to content</a>
+
+    <header class="nav-wrap" role="banner">
+        <div class="container nav">
+            <a class="brand" href="index.html">Michael Yousi</a>
+            <nav class="nav-links" id="navLinks" role="navigation" aria-label="Primary navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html" class="active">Projects</a>
+                <a href="contact.html">Contact</a>
+                <a class="btn" href="contact.html">Hire Me</a>
+            </nav>
+            <button id="navToggle" class="nav-toggle" aria-controls="navLinks" aria-expanded="false"
+                aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero">
+            <div class="container">
+                <p class="section-label">My Work</p>
+                <h1>Projects &amp; <span class="gradient-text">Case Studies</span></h1>
+                <p>A collection of projects I've built — from side projects to real products. Each one taught me
+                    something new.</p>
+            </div>
+        </section>
+
+        <section style="padding-top:0">
+            <div class="container">
+                <div class="filter-bar" role="group" aria-label="Filter projects">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile</button>
+                    <button class="filter-btn" data-filter="design">Design</button>
+                </div>
+                <div id="allProjectsGrid" class="all-projects-grid" aria-live="polite">
+                    <!-- Inserted by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section style="text-align:center;padding:4rem 0">
+            <div class="container">
+                <p class="section-label">Interested in working together?</p>
+                <h2 class="section-title">Let's build something great</h2>
+                <p class="section-desc" style="margin:0 auto 2rem">Have a project in mind? I'm always open to new
+                    freelance opportunities and collaborations.</p>
+                <a class="btn" href="contact.html">Get in Touch →</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="brand" href="index.html">Michael Yousi</a>
+                    <p>Building digital products that make a difference — one commit at a time.</p>
+                </div>
+                <div class="footer-col">
+                    <h5>Navigation</h5>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h5>Contact</h5>
+                    <a href="mailto:michaelyousi5@gmail.com">michaelyousi5@gmail.com</a>
+                    <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2025 Michael Yousi. All rights reserved.</span>
+                <span>Designed &amp; developed with ❤️</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>

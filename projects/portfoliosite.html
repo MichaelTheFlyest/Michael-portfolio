@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portfolio Site — Michael Yousi</title>
+    <meta name="description" content="This Portfolio — hand-crafted HTML/CSS/JS portfolio by Michael Yousi." />
+    <link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+    <a class="sr-only" href="#main">Skip to content</a>
+    <header class="nav-wrap" role="banner">
+        <div class="container nav">
+            <a class="brand" href="../index.html">Michael Yousi</a>
+            <nav class="nav-links" id="navLinks" role="navigation" aria-label="Primary navigation">
+                <a href="../index.html">Home</a><a href="../about.html">About</a>
+                <a href="../projects.html" class="active">Projects</a>
+                <a href="../contact.html">Contact</a>
+                <a class="btn" href="../contact.html">Hire Me</a>
+            </nav>
+            <button id="navToggle" class="nav-toggle" aria-controls="navLinks" aria-expanded="false"
+                aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="project-detail-hero">
+            <div class="container">
+                <a class="project-back" href="../projects.html">← Back to Projects</a>
+                <p class="section-label">Web · Design · 2025</p>
+                <h1>This Portfolio Site</h1>
+                <p class="lead">A hand-crafted, fully responsive personal portfolio — no frameworks, no build tools,
+                    just pure HTML, CSS, and vanilla JavaScript. Fast, accessible, and beautiful by design.</p>
+                <div class="project-meta">
+                    <div class="meta-item"><span class="meta-label">Role</span><span class="meta-val">Designer &amp;
+                            Developer</span></div>
+                    <div class="meta-item"><span class="meta-label">Platform</span><span class="meta-val">Web
+                            (Vanilla)</span></div>
+                    <div class="meta-item"><span class="meta-label">Duration</span><span class="meta-val">2 weeks</span>
+                    </div>
+                    <div class="meta-item"><span class="meta-label">Status</span><span class="meta-val"
+                            style="color:var(--green)">You're here!</span></div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="project-showcase reveal" style="background:linear-gradient(135deg,#ec489922,#9333ea22)">
+                <span
+                    style="font-size:4rem;font-weight:900;color:#f472b6;letter-spacing:-3px;font-family:inherit">PF</span>
+            </div>
+            <div class="project-content-grid">
+                <div>
+                    <div class="project-section reveal">
+                        <h2>Overview</h2>
+                        <p>This site is itself a project — built entirely without frameworks or build tools. Every
+                            animation, every layout, every interaction is hand-written. The goal was to demonstrate that
+                            great web design doesn't require a framework; it requires care and craft.</p>
+                        <p>The design system is built around CSS custom properties, with a dark theme, glassmorphism
+                            effects, and micro-animations that bring the page to life without overwhelming the content.
+                        </p>
+                    </div>
+                    <div class="project-section reveal">
+                        <h2>Design Decisions</h2>
+                        <ul>
+                            <li>Dark-first design with a deep blue palette and purple/cyan accents</li>
+                            <li>Glassmorphism navbar and profile card for depth</li>
+                            <li>Typed text effect and pulse animation on the hero</li>
+                            <li>Scroll-triggered reveal animations via IntersectionObserver</li>
+                            <li>Animated skill bars with dynamic width transitions</li>
+                            <li>Mobile-first responsive layout down to 320px</li>
+                            <li>Accessible: semantic HTML, focus styles, ARIA labels, skip link</li>
+                            <li>Zero JavaScript dependencies — everything is vanilla</li>
+                        </ul>
+                    </div>
+                    <div class="project-section reveal">
+                        <h2>What I Learned</h2>
+                        <p>Building without a framework forces you to deeply understand the browser's capabilities. I
+                            learned a lot about CSS containment, composite layers, and paint optimization to keep
+                            animations smooth on low-powered devices.</p>
+                        <p>The project also deepened my appreciation for accessibility — every UI decision was run
+                            through the lens of keyboard navigation and screen reader compatibility.</p>
+                    </div>
+                    <div class="project-section reveal">
+                        <h2>Tech Stack</h2>
+                        <div class="tech-stack-grid">
+                            <span class="tech-pill">HTML5</span>
+                            <span class="tech-pill">CSS3 (Custom Properties)</span>
+                            <span class="tech-pill">Vanilla JavaScript</span>
+                            <span class="tech-pill">IntersectionObserver API</span>
+                            <span class="tech-pill">CSS Animations</span>
+                            <span class="tech-pill">Google Fonts (Inter)</span>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="project-links-card reveal">
+                        <h4>Project Links</h4>
+                        <a class="btn" href="../index.html">You're Already Here!</a>
+                        <a class="btn ghost" href="https://github.com" target="_blank" rel="noopener">View Source on
+                            GitHub</a>
+                        <a class="btn ghost" href="../contact.html">Get in touch</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section style="padding:4rem 0;border-top:1px solid var(--border);margin-top:3rem">
+            <div class="container"
+                style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem">
+                <div>
+                    <p class="muted" style="font-size:0.85rem">Back to start</p>
+                    <h3 style="margin:0">TaskFlow →</h3>
+                </div>
+                <a class="btn ghost" href="taskflow.html">View TaskFlow</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><a class="brand" href="../index.html">Michael Yousi</a>
+                    <p>Building digital products that make a difference.</p>
+                </div>
+                <div class="footer-col">
+                    <h5>Navigation</h5><a href="../index.html">Home</a><a href="../about.html">About</a><a
+                        href="../projects.html">Projects</a><a href="../contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h5>Contact</h5><a href="mailto:michaelyousi5@gmail.com">michaelyousi5@gmail.com</a>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© 2025 Michael Yousi</span><span>Designed &amp; developed with ❤️</span>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/main.js" defer></script>
+</body>
+
+</html>

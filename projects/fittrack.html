@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>FitTrack — Michael Yousi</title>
+    <meta name="description" content="FitTrack — Cross-platform fitness tracker app by Michael Yousi." />
+    <link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+    <a class="sr-only" href="#main">Skip to content</a>
+    <header class="nav-wrap" role="banner">
+        <div class="container nav">
+            <a class="brand" href="../index.html">Michael Yousi</a>
+            <nav class="nav-links" id="navLinks" role="navigation" aria-label="Primary navigation">
+                <a href="../index.html">Home</a>
+                <a href="../about.html">About</a>
+                <a href="../projects.html" class="active">Projects</a>
+                <a href="../contact.html">Contact</a>
+                <a class="btn" href="../contact.html">Hire Me</a>
+            </nav>
+            <button id="navToggle" class="nav-toggle" aria-controls="navLinks" aria-expanded="false"
+                aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="project-detail-hero">
+            <div class="container">
+                <a class="project-back" href="../projects.html">← Back to Projects</a>
+                <div class="project-hero-grid">
+                    <div>
+                        <p class="section-label">Mobile App · 2023</p>
+                        <h1>FitTrack</h1>
+                        <p class="lead">A cross-platform fitness tracker with personalized workout plans, calorie
+                            tracking, wearable device sync, and beautiful progress analytics — all in one app.</p>
+                        <div class="project-meta">
+                            <div class="meta-item"><span class="meta-label">Role</span><span class="meta-val">Mobile
+                                    Developer</span></div>
+                            <div class="meta-item"><span class="meta-label">Platform</span><span class="meta-val">iOS
+                                    &amp; Android</span></div>
+                            <div class="meta-item"><span class="meta-label">Duration</span><span class="meta-val">5
+                                    months</span></div>
+                            <div class="meta-item"><span class="meta-label">Status</span><span class="meta-val"
+                                    style="color:var(--green)">✅ Shipped</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="project-showcase reveal" style="background:linear-gradient(135deg,#ff6b6b22,#cc333322)">
+                <span
+                    style="font-size:4rem;font-weight:900;color:#ff9999;letter-spacing:-3px;font-family:inherit">FT</span>
+            </div>
+            <div class="project-content-grid">
+                <div>
+                    <div class="project-section reveal">
+                        <h2>Overview</h2>
+                        <p>FitTrack started as a personal project — I wanted an app that tracks workouts without the
+                            complexity and subscription walls of big fitness apps. It evolved into a full-featured
+                            tracker that I shared with friends, then polished and released publicly.</p>
+                        <p>The app integrates with Apple HealthKit and Google Fit to pull in step counts, heart rate,
+                            and sleep data, giving users a complete picture of their health in one place.</p>
+                    </div>
+
+                    <div class="project-section reveal">
+                        <h2>Key Features</h2>
+                        <ul>
+                            <li>300+ exercise library with video demonstrations</li>
+                            <li>Custom workout plan builder with progression tracking</li>
+                            <li>Calorie and macro tracker with barcode scanner</li>
+                            <li>Apple HealthKit &amp; Google Fit integration</li>
+                            <li>Body measurements and progress photo timeline</li>
+                            <li>Interactive charts for strength, weight, and cardio progress</li>
+                            <li>Rest timer with haptic feedback</li>
+                            <li>Social challenges and leaderboards</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-section reveal">
+                        <h2>Design Philosophy</h2>
+                        <p>The app was designed mobile-first with usability in mind — especially important in a gym
+                            setting where users are sweaty, tired, and don't want to tap through five screens to log a
+                            set. Key actions require 1-2 taps maximum.</p>
+                        <p>I ran several user tests, iterated on the workout logging UX three times, and reduced the
+                            time to log a completed set from 8 seconds to under 3 seconds.</p>
+                    </div>
+
+                    <div class="project-section reveal">
+                        <h2>Tech Stack</h2>
+                        <div class="tech-stack-grid">
+                            <span class="tech-pill">Flutter</span>
+                            <span class="tech-pill">Dart</span>
+                            <span class="tech-pill">Firebase</span>
+                            <span class="tech-pill">Cloud Firestore</span>
+                            <span class="tech-pill">Firebase Auth</span>
+                            <span class="tech-pill">HealthKit</span>
+                            <span class="tech-pill">Google Fit API</span>
+                            <span class="tech-pill">fl_chart</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="project-links-card reveal">
+                        <h4>Project Links</h4>
+                        <a class="btn" href="#" target="_blank" rel="noopener">Live Demo</a>
+                        <a class="btn ghost" href="https://github.com" target="_blank" rel="noopener">View on GitHub</a>
+                        <a class="btn ghost" href="../contact.html">Discuss this project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section style="padding:4rem 0;border-top:1px solid var(--border);margin-top:3rem">
+            <div class="container"
+                style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem">
+                <div>
+                    <p class="muted" style="font-size:0.85rem">Next Project</p>
+                    <h3 style="margin:0">WeatherVue →</h3>
+                </div>
+                <a class="btn ghost" href="weathervue.html">View WeatherVue</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><a class="brand" href="../index.html">Michael Yousi</a>
+                    <p>Building digital products that make a difference.</p>
+                </div>
+                <div class="footer-col">
+                    <h5>Navigation</h5><a href="../index.html">Home</a><a href="../about.html">About</a><a
+                        href="../projects.html">Projects</a><a href="../contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h5>Contact</h5><a href="mailto:michaelyousi5@gmail.com">michaelyousi5@gmail.com</a><a
+                        href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© 2025 Michael Yousi</span><span>Designed &amp; developed with ❤️</span>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/main.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ShopWave — Michael Yousi</title>
+    <meta name="description" content="ShopWave — Full-stack e-commerce platform built by Michael Yousi." />
+    <link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+    <a class="sr-only" href="#main">Skip to content</a>
+    <header class="nav-wrap" role="banner">
+        <div class="container nav">
+            <a class="brand" href="../index.html">Michael Yousi</a>
+            <nav class="nav-links" id="navLinks" role="navigation" aria-label="Primary navigation">
+                <a href="../index.html">Home</a>
+                <a href="../about.html">About</a>
+                <a href="../projects.html" class="active">Projects</a>
+                <a href="../contact.html">Contact</a>
+                <a class="btn" href="../contact.html">Hire Me</a>
+            </nav>
+            <button id="navToggle" class="nav-toggle" aria-controls="navLinks" aria-expanded="false"
+                aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="project-detail-hero">
+            <div class="container">
+                <a class="project-back" href="../projects.html">← Back to Projects</a>
+                <div class="project-hero-grid">
+                    <div>
+                        <p class="section-label">Web App · 2024</p>
+                        <h1>ShopWave</h1>
+                        <p class="lead">A production-ready, full-stack e-commerce platform with Stripe payment
+                            integration, a fully-featured admin dashboard, and a blazing-fast Next.js storefront.</p>
+                        <div class="project-meta">
+                            <div class="meta-item"><span class="meta-label">Role</span><span class="meta-val">Fullstack
+                                    Developer</span></div>
+                            <div class="meta-item"><span class="meta-label">Platform</span><span class="meta-val">Web
+                                    (Next.js)</span></div>
+                            <div class="meta-item"><span class="meta-label">Duration</span><span class="meta-val">4
+                                    months</span></div>
+                            <div class="meta-item"><span class="meta-label">Status</span><span class="meta-val"
+                                    style="color:var(--green)">✅ Live</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="project-showcase reveal" style="background:linear-gradient(135deg,#00d4ff22,#0090b022)">
+                <span
+                    style="font-size:4rem;font-weight:900;color:#67e7ff;letter-spacing:-3px;font-family:inherit">SW</span>
+            </div>
+            <div class="project-content-grid">
+                <div>
+                    <div class="project-section reveal">
+                        <h2>Overview</h2>
+                        <p>ShopWave is a complete e-commerce solution I built from scratch, covering every layer of the
+                            stack — from the database schema to the pixel-perfect storefront. It handles everything a
+                            real online store needs: product catalog, cart, checkout, orders, and inventory management.
+                        </p>
+                        <p>The project was initially built as a freelance project for a local retailer, then evolved
+                            into a reusable open-source template that other developers can fork and customize.</p>
+                    </div>
+
+                    <div class="project-section reveal">
+                        <h2>Key Features</h2>
+                        <ul>
+                            <li>Full product catalog with search, filters, and categories</li>
+                            <li>Shopping cart with persistent storage (localStorage + DB)</li>
+                            <li>Stripe Checkout integration with webhook handling</li>
+                            <li>Admin dashboard for product, order, and inventory management</li>
+                            <li>User authentication with NextAuth.js (OAuth + email)</li>
+                            <li>Image optimization with Next.js Image component</li>
+                            <li>Order tracking and email notifications</li>
+                            <li>SEO-optimized product pages with structured data</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-section reveal">
+                        <h2>Technical Highlights</h2>
+                        <p>The storefront uses Static Site Generation (SSG) for product pages, making them ultra-fast
+                            and SEO-friendly. Cart state is synced between localStorage and the database, so logged-in
+                            users never lose their cart across devices.</p>
+                        <p>Stripe webhooks are secured with signature verification and idempotency keys, ensuring
+                            payments are processed exactly once even if webhooks arrive multiple times.</p>
+                    </div>
+
+                    <div class="project-section reveal">
+                        <h2>Tech Stack</h2>
+                        <div class="tech-stack-grid">
+                            <span class="tech-pill">Next.js 14</span>
+                            <span class="tech-pill">TypeScript</span>
+                            <span class="tech-pill">PostgreSQL</span>
+                            <span class="tech-pill">Prisma ORM</span>
+                            <span class="tech-pill">Stripe</span>
+                            <span class="tech-pill">NextAuth.js</span>
+                            <span class="tech-pill">Tailwind CSS</span>
+                            <span class="tech-pill">Vercel</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="project-links-card reveal">
+                        <h4>Project Links</h4>
+                        <a class="btn" href="#" target="_blank" rel="noopener">Live Demo</a>
+                        <a class="btn ghost" href="https://github.com" target="_blank" rel="noopener">View on GitHub</a>
+                        <a class="btn ghost" href="../contact.html">Discuss this project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section style="padding:4rem 0;border-top:1px solid var(--border);margin-top:3rem">
+            <div class="container"
+                style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem">
+                <div>
+                    <p class="muted" style="font-size:0.85rem">Next Project</p>
+                    <h3 style="margin:0">FitTrack →</h3>
+                </div>
+                <a class="btn ghost" href="fittrack.html">View FitTrack</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><a class="brand" href="../index.html">Michael Yousi</a>
+                    <p>Building digital products that make a difference.</p>
+                </div>
+                <div class="footer-col">
+                    <h5>Navigation</h5><a href="../index.html">Home</a><a href="../about.html">About</a><a
+                        href="../projects.html">Projects</a><a href="../contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h5>Contact</h5><a href="mailto:michaelyousi5@gmail.com">michaelyousi5@gmail.com</a><a
+                        href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© 2025 Michael Yousi</span><span>Designed &amp; developed with ❤️</span>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/main.js" defer></script>
+</body>
+
+</html>

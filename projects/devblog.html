@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DevBlog CMS — Michael Yousi</title>
+    <meta name="description" content="DevBlog CMS — Headless CMS for developers by Michael Yousi." />
+    <link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+    <a class="sr-only" href="#main">Skip to content</a>
+    <header class="nav-wrap" role="banner">
+        <div class="container nav">
+            <a class="brand" href="../index.html">Michael Yousi</a>
+            <nav class="nav-links" id="navLinks" role="navigation" aria-label="Primary navigation">
+                <a href="../index.html">Home</a><a href="../about.html">About</a>
+                <a href="../projects.html" class="active">Projects</a>
+                <a href="../contact.html">Contact</a>
+                <a class="btn" href="../contact.html">Hire Me</a>
+            </nav>
+            <button id="navToggle" class="nav-toggle" aria-controls="navLinks" aria-expanded="false"
+                aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="project-detail-hero">
+            <div class="container">
+                <a class="project-back" href="../projects.html">← Back to Projects</a>
+                <p class="section-label">Web App · 2023</p>
+                <h1>DevBlog CMS</h1>
+                <p class="lead">A headless CMS built for developers — with a Markdown editor, real-time preview, syntax
+                    highlighting for 50+ languages, built-in SEO tools, and RSS feed generation.</p>
+                <div class="project-meta">
+                    <div class="meta-item"><span class="meta-label">Role</span><span class="meta-val">Fullstack
+                            Developer</span></div>
+                    <div class="meta-item"><span class="meta-label">Platform</span><span class="meta-val">Web
+                            (React)</span></div>
+                    <div class="meta-item"><span class="meta-label">Duration</span><span class="meta-val">3
+                            months</span></div>
+                    <div class="meta-item"><span class="meta-label">Status</span><span class="meta-val"
+                            style="color:var(--green)">Open Source</span></div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="project-showcase reveal" style="background:linear-gradient(135deg,#22c55e22,#16a34a22)">
+                <span
+                    style="font-size:4rem;font-weight:900;color:#4ade80;letter-spacing:-3px;font-family:inherit">DB</span>
+            </div>
+            <div class="project-content-grid">
+                <div>
+                    <div class="project-section reveal">
+                        <h2>Overview</h2>
+                        <p>DevBlog is a headless CMS specifically designed for technical writers and developers. Unlike
+                            generic CMSes, it treats code as a first-class citizen — with inline code formatting,
+                            multi-language syntax blocks, and embeddable interactive demos.</p>
+                        <p>The backend exposes a GraphQL API, making it easy to consume content in any frontend — React,
+                            Next.js, Vue, Astro, or even mobile apps.</p>
+                    </div>
+                    <div class="project-section reveal">
+                        <h2>Key Features</h2>
+                        <ul>
+                            <li>Split-pane Markdown editor with live preview</li>
+                            <li>Syntax highlighting via Prism.js (50+ languages)</li>
+                            <li>Built-in SEO fields (title, description, OG image)</li>
+                            <li>GraphQL API with pagination and filtering</li>
+                            <li>RSS and Atom feed generation</li>
+                            <li>Image CDN integration with automatic optimization</li>
+                            <li>Draft/publish workflow with scheduled publishing</li>
+                            <li>Multi-author support with role-based access</li>
+                        </ul>
+                    </div>
+                    <div class="project-section reveal">
+                        <h2>Tech Stack</h2>
+                        <div class="tech-stack-grid">
+                            <span class="tech-pill">React</span>
+                            <span class="tech-pill">GraphQL</span>
+                            <span class="tech-pill">Apollo Server</span>
+                            <span class="tech-pill">Prisma</span>
+                            <span class="tech-pill">PostgreSQL</span>
+                            <span class="tech-pill">Prism.js</span>
+                            <span class="tech-pill">AWS S3</span>
+                            <span class="tech-pill">Docker</span>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="project-links-card reveal">
+                        <h4>Project Links</h4>
+                        <a class="btn" href="#" target="_blank" rel="noopener">Live Demo</a>
+                        <a class="btn ghost" href="https://github.com" target="_blank" rel="noopener">View on GitHub</a>
+                        <a class="btn ghost" href="../contact.html">Discuss this project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section style="padding:4rem 0;border-top:1px solid var(--border);margin-top:3rem">
+            <div class="container"
+                style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem">
+                <div>
+                    <p class="muted" style="font-size:0.85rem">Next Project</p>
+                    <h3 style="margin:0">This Portfolio →</h3>
+                </div>
+                <a class="btn ghost" href="portfoliosite.html">View Portfolio Site</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><a class="brand" href="../index.html">Michael Yousi</a>
+                    <p>Building digital products that make a difference.</p>
+                </div>
+                <div class="footer-col">
+                    <h5>Navigation</h5><a href="../index.html">Home</a><a href="../about.html">About</a><a
+                        href="../projects.html">Projects</a><a href="../contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h5>Contact</h5><a href="mailto:michaelyousi5@gmail.com">michaelyousi5@gmail.com</a>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© 2025 Michael Yousi</span><span>Designed &amp; developed with ❤️</span>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/main.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact — Michael Yousi</title>
+    <meta name="description"
+        content="Get in touch with Michael Yousi — available for freelance, full-time, and collaboration." />
+    <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+    <a class="sr-only" href="#main">Skip to content</a>
+
+    <header class="nav-wrap" role="banner">
+        <div class="container nav">
+            <a class="brand" href="index.html">Michael Yousi</a>
+            <nav class="nav-links" id="navLinks" role="navigation" aria-label="Primary navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html" class="active">Contact</a>
+                <a class="btn" href="contact.html">Hire Me</a>
+            </nav>
+            <button id="navToggle" class="nav-toggle" aria-controls="navLinks" aria-expanded="false"
+                aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero">
+            <div class="container">
+                <p class="section-label">Let's connect</p>
+                <h1>Get in <span class="gradient-text">Touch</span></h1>
+                <p>Have a project in mind, a question, or just want to say hello? I'd love to hear from you.</p>
+            </div>
+        </section>
+
+        <section style="padding-top:0">
+            <div class="container contact-grid">
+                <!-- CONTACT INFO -->
+                <div class="contact-info reveal">
+                    <div>
+                        <h2 style="margin-bottom:0.5rem">Let's work together</h2>
+                        <p class="muted">I'm currently available for freelance projects, full-time roles, and
+                            interesting collaborations. Response time: within 24 hours.</p>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">@</div>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:michaelyousi5@gmail.com">michaelyousi5@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon" style="font-size:0.75rem;font-weight:800">IN</div>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <a href="https://linkedin.com" target="_blank"
+                                rel="noopener">linkedin.com/in/michaelyousi</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon" style="font-size:0.8rem;font-weight:800">GH</div>
+                        <div>
+                            <h4>GitHub</h4>
+                            <a href="https://github.com" target="_blank" rel="noopener">github.com/michaelyousi</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon" style="font-size:0.8rem;font-weight:800">LOC</div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Egypt — Available Worldwide (Remote)</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon" style="font-size:0.8rem;font-weight:800">AVL</div>
+                        <div>
+                            <h4>Availability</h4>
+                            <p>Open to new opportunities · Mon–Fri · EET (UTC+2)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CONTACT FORM -->
+            <div class="contact-form-wrap reveal">
+                <h3>Send me a message</h3>
+                <form id="contactForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fname">First Name *</label>
+                            <input type="text" id="fname" name="fname" placeholder="John" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="lname">Last Name *</label>
+                            <input type="text" id="lname" name="lname" placeholder="Doe" required />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a topic…</option>
+                            <option>Freelance Project</option>
+                            <option>Full-time Opportunity</option>
+                            <option>Collaboration</option>
+                            <option>Question / General</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="budget">Budget Range (optional)</label>
+                        <select id="budget" name="budget">
+                            <option value="">Select a range…</option>
+                            <option>Under $500</option>
+                            <option>$500 – $2,000</option>
+                            <option>$2,000 – $5,000</option>
+                            <option>$5,000 – $10,000</option>
+                            <option>$10,000+</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message"
+                            placeholder="Tell me about your project, idea, or question…" required></textarea>
+                    </div>
+                    <button class="btn" type="submit" style="width:100%">Send Message</button>
+                    <div id="formStatus" class="form-status" role="status"></div>
+                </form>
+            </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="brand" href="index.html">Michael Yousi</a>
+                    <p>Building digital products that make a difference — one commit at a time.</p>
+                </div>
+                <div class="footer-col">
+                    <h5>Navigation</h5>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h5>Contact</h5>
+                    <a href="mailto:michaelyousi5@gmail.com">michaelyousi5@gmail.com</a>
+                    <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2025 Michael Yousi. All rights reserved.</span>
+                <span>Designed &amp; developed with ❤️</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>
